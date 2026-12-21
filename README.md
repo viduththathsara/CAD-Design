@@ -10,25 +10,22 @@ This repository contains my mechanical engineering and CAD design projects devel
 
 A collection of gear designs developed using mechanical engineering principles and mathematical calculations.
 
-- Spur Gear Design
-- Helical Gear Design — Coming Soon
-
-### Motor and parts
+- [Gear Design](Gear-Design/README.md)
 
 ## Software and Tools
 
 - SOLIDWORKS
-- 
+-
 
 ## Project Resources
 
-Each project folder may include:
+Individual project folders may include:
 
 - SOLIDWORKS part files (.SLDPRT)
 - SOLIDWORKS assembly files (.SLDASM)
-- Engineering drawings (.SLDDRW / PDF) — not yet
+- Engineering drawings (.SLDDRW / PDF)-not yet
 - Mathematical equations and design calculations
-- other resources (Books/catalogue )
+- other resources(Books,catalogue)
 - Project images and renders
 
 ## About Me
