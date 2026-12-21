@@ -29,4 +29,4 @@ The project includes mathematical design calculations, individual gear models, g
 
 Watch the complete spur gear design, modelling and assembly process on YouTube:
 
-[Watch Spur Gear Design on YouTube]([YOUR_YOUTUBE_VIDEO_LINK](https://youtu.be/fnk7t3DQN8o))
+[Watch Spur Gear Design on YouTube](https://youtu.be/fnk7t3DQN8o)
