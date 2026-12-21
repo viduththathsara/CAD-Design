@@ -1,0 +1,10 @@
+﻿"Teeth"= 12
+"Module"= 0.5
+"Pressure Angle"= 20deg
+"pitchdiameter"= "Module" * "Teeth"
+"OutsideDiameter"= "pitchdiameter" + 2 * "Module"
+"Root diameter"= "pitchdiameter" - 2.5 * "Module"
+"BaseDiameter"= "pitchdiameter" * COS ( "Pressure Angle" )
+"involute parameter"= sqr ( ( "OutsideDiameter" / "BaseDiameter" ) ^ 2 - 1 )
+"MidAngle"= 90 / ( "Teeth" )
+"R_fillet"= 0.9 * "BaseDiameter" / 2 * ( pi / ( 2 * "Teeth" ) - ( tan ( "Pressure Angle" ) - "Pressure Angle" * pi / 180 ) )
