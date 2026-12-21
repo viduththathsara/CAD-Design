@@ -19,6 +19,14 @@ The project includes mathematical design calculations, individual gear models, g
 
 - SOLIDWORKS
 
-## Video Demonstration
+## Design Demonstration
 
-YouTube: Add video link here.
+### Animation Preview
+
+![Spur Gear Animation](Images/new_asm-ezgif.com-optimize.gif)
+
+### Full Design Video
+
+Watch the complete spur gear design, modelling and assembly process on YouTube:
+
+[Watch Spur Gear Design on YouTube](YOUR_YOUTUBE_VIDEO_LINK)
