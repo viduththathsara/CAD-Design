@@ -23,7 +23,7 @@ The project includes mathematical design calculations, individual gear models, g
 
 ### Animation Preview
 
-![Spur Gear Animation](Images/new_asm-ezgif.com-optimize.gif)
+![Spur Gear Assembly Animation](Images/new_asm-ezgif.com-optimize.gif)
 
 ### Full Design Video
 
