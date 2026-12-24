@@ -29,4 +29,4 @@ The project includes mathematical design calculations, involute tooth profile ge
 
 Watch the complete helical gear design, modelling and assembly process on YouTube:
 
-[Watch Helical Gear Design on YouTube]((https://youtu.be/HNmM9DoSKvE))
+[Watch Helical Gear Design on YouTube](https://youtu.be/HNmM9DoSKvE)
