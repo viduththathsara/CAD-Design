@@ -23,7 +23,7 @@ The project includes mathematical design calculations, involute tooth profile ge
 
 ### Animation Preview
 
-![Helical Gear Assembly Animation](/Images/ezgif.com-optimize.gif)
+![Helical Gear Assembly Animation](Images/ezgif.com-optimize.gif)
 
 ### Full Design Video
 
