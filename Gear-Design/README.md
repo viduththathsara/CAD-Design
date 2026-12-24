@@ -6,17 +6,17 @@ This section contains gear modelling projects developed using SOLIDWORKS, applyi
 
 ## Gear Projects
 
-### 1. Spur Gear Design
-
-**Status:** Coming Soon
-
-Development of spur gear models using mathematical involute equations, accurate tooth geometry and mechanical design principles.
+Development of  gear models using mathematical involute equations, accurate tooth geometry and mechanical design principles.
 
 Project resources will include 3D models, gear assemblies, engineering drawings, mathematical equations and design calculations.
 
+### 1. Spur Gear Design
+
+**Status:** Finished
+
 ### 2. Helical Gear Design
 
-**Status:** Planned
+**Status:** Finished
 
 ### 3. Bevel Gear Design
 
