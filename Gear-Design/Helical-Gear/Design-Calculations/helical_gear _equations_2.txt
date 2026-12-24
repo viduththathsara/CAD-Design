@@ -1,0 +1,18 @@
+﻿"HelixAngle" = 45deg
+"Module"= 1
+"Transverse module" = "Module" / COS ( "HelixAngle" ) 
+"Teeth" = 26
+"PressureAngle"= 20
+"TransversePressureAngle"= atn ( tan ( "PressureAngle" ) / cos ( "HelixAngle" ) )
+"Face Width"= 12
+"TransversePitchPiameter"= "Transverse module" * "Teeth"
+"TransverseOutsideDiameter" = "TransversePitchPiameter" + 2 * "Module"
+"TransverseRootDiameter" = "TransversePitchPiameter" - 2.5 * "Module"
+"TransverseBaseDiameter"= "TransversePitchPiameter" * COS ( "TransversePressureAngle" )
+"TransverseInvoluteParameter"= sqr ( ( "TransverseOutsideDiameter" / "TransverseBaseDiameter" ) ^ 2 - 1 )
+"MidAngle"= 360 / ( "Teeth" * 4 )
+"R_fillet"= 0.9 * "TransverseBaseDiameter" / 2 * ( pi / ( 2 * "Teeth" ) - ( tan ( "TransversePressureAngle" ) - ( "TransversePressureAngle" * pi / 180 ) ) )
+"Lead"= PI * "TransversePitchPiameter" / TAN ( "HelixAngle" )
+"TwistAngle"= 360 * "Face Width" / "Lead"
+"SweepLength"= "Face Width"
+
